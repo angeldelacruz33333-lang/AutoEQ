@@ -1,0 +1,2 @@
+# AutoEQ
+Mi ecualizador inteligente "
